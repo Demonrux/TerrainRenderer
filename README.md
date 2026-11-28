@@ -15,9 +15,8 @@
   - Масштабирование (увеличение/уменьшение)
 - **Интерфейс**: Графический интерфейс на Qt
   
-## Диаграмма классов
-<img width="800" height="700" alt="mainwindow_8h__incl" src="https://github.com/user-attachments/assets/39707142-183f-4f55-a6af-d9e5173f22c7" />
-
+## Диаграмма проекта
+<img width="2120" height="2280" alt="3d-surface-visualization-architecture" src="https://github.com/user-attachments/assets/5d8ba4f2-f311-4c54-b970-5258cb7e0fa0" />
 
 ## Полная структура проекта
 ```
