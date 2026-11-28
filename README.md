@@ -20,7 +20,7 @@
 
 ## Полная структура проекта
 ```
-OOP_lab4/
+TerrainRenderer/
 - core/ # Основные классы ядра
 │ ─ basefilereader.h
 │ ─ constants.h
@@ -41,7 +41,7 @@ OOP_lab4/
 ├── ui/ # Пользовательский интерфейс
 │ ├── mainwindow.h/cpp
 │ └── mainwindow.ui
-├── OOP_lab4.pro # Файл проекта qmake
+├── TerrainRenderer.pro # Файл проекта qmake
 └── main.cpp
 ```
 
