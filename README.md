@@ -85,9 +85,9 @@ TerrainRenderer/
 ### Сборка с помощью qmake
 
 ```bash
-qmake OOP_lab4.pro
+qmake TerrainRenderer.pro
 make
-./OOP_lab4
+./TerrainRenderer
 Использование
 
 Загрузка данных:
